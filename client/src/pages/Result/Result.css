@@ -1,0 +1,149 @@
+/* Container */
+.result-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 90vh;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background-color: #f9fafb; /* Light background for contrast */
+}
+
+/* Image Section */
+.image-wrapper {
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+.result-image {
+  max-width: 320px;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Loading Bar */
+.loading-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 4px;
+  background-color: #3b82f6; /* Tailwind blue-500 */
+  width: 0;
+}
+
+.loading-bar.loading {
+  width: 100%;
+  transition: width 10s ease-in-out;
+}
+
+.loading-text {
+  margin-top: 0.5rem;
+  color: #191818;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* Input Section */
+.input-section {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  background-color: #404040; /* Dark neutral */
+  color: white;
+  font-size: 0.875rem;
+  padding: 0.5rem;
+  margin-top: 2rem;
+  border-radius: 9999px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.input-field {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  color: white !important;
+  border-radius: 9999px;
+}
+
+.input-field::placeholder {
+  color: #d4d4d4;
+  font-style: italic;
+}
+
+/* Button */
+.generate-button {
+  background-color: #18181b; /* Zinc-900 */
+  color: white;
+  padding: 0.75rem 1.75rem;
+  margin-left: 1rem;
+  border: none;
+  border-radius: 9999px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.generate-button:hover {
+  background-color: #27272a; /* Slightly lighter zinc */
+  transform: translateY(-2px);
+}
+
+.generate-button:active {
+  transform: scale(0.98);
+  background-color: #3f3f46; /* Even lighter zinc */
+}
+
+.generate-button:disabled {
+  background-color: #52525b;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.generate-another,
+.download-button {
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+/* Generate Another */
+.generate-another {
+  background: transparent;
+  border: 1px solid #18181b;
+  color: #18181b;
+}
+
+.generate-another:hover {
+  background-color: #f3f4f6; /* Light hover */
+}
+
+/* Download Button */
+.download-button {
+  background-color: #18181b;
+  color: white;
+  text-decoration: none;
+  border: none;
+}
+
+.download-button:hover {
+  background-color: #27272a;
+}

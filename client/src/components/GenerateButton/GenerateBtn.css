@@ -1,0 +1,48 @@
+.generate-btn-container {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.generate-btn-heading {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #1f2937; /* neutral-800 */
+  margin-top: 1rem;
+  padding: 1.5rem 0;
+}
+
+@media (min-width: 768px) {
+  .generate-btn-heading {
+    font-size: 2rem;
+    padding: 4rem 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  .generate-btn-heading {
+    font-size: 2.5rem;
+  }
+}
+
+.generate-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 3rem;
+  border-radius: 9999px;
+  background-color: #000;
+  color: #fff;
+  margin: 0 auto;
+  transition: transform 0.5s ease;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.generate-btn:hover {
+  transform: scale(1.05);
+}
+
+.generate-btn img {
+  height: 1.5rem;
+}

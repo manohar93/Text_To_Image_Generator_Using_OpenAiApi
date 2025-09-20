@@ -1,0 +1,112 @@
+/* src/components/Header.css */
+
+.header-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin: 5rem 0; /* Equivalent to my-20 */
+}
+
+.header-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem; /* Equivalent to gap-2 */
+  background-color: white;
+  padding: 0.25rem 1.5rem; /* px-6 py-1 */
+  border-radius: 9999px; /* Fully rounded */
+  border: 1px solid #737373; /* Tailwind border-neutral-500 */
+  color: #78716c; /* Tailwind text-stone-500 */
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.header-title {
+  font-size: 2.5rem;           /* Base size ~text-4xl */
+  font-weight: 700;            /* Bold and confident */
+  line-height: 1.2;            /* Tight line spacing for punch */
+  max-width: 320px;            /* Restrict width for mobile readability */
+  margin: 2.5rem auto 0 auto;  /* mt-10 + mx-auto */
+  text-align: center;
+  color: #1f2937;              /* Tailwind gray-800 for strong contrast */
+  letter-spacing: -0.5px;      /* Slight tightening for elegance */
+  transition: all 0.3s ease;   /* Smooth scaling or hover effects */
+}
+
+.highlighted-word {
+  color: #656cfe; /* Tailwind amber-500 */
+}
+
+.tagline-text {
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  font-weight: 500;
+  color: #000000;
+  text-align: center;
+  margin: 1.5rem auto;
+  max-width: 700px;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.generate-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background-color: #000; /* Black background */
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 20px; /* Rounded corners */
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.generate-btn:hover {
+  background-color: #1a1a1a; /* Slightly lighter on hover */
+}
+
+.generate-btn img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+.image-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px; /* spacing between images */
+  justify-content: center; /* center the images horizontally */
+  padding: 16px;
+}
+
+.grid-img {
+  width: 70px;
+  height: auto;
+  border-radius: 8px; /* optional: rounded corners */
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.grid-img:hover {
+  transform: scale(1.05); /* subtle zoom on hover */
+}
+
+.image-caption {
+  font-size: 16px;
+  color: #444;
+  text-align: center;
+  margin-top: 20px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+@media (min-width: 640px) {
+  .header-title {
+    font-size: 4.5rem;         /* sm:text-7xl */
+    max-width: 600px;
+  }
+}

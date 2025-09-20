@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*{
+  font-family: Outfit;
+}
+
+/* src/App.css */
+
+.app-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #f0fdfa, #ffedd5); /* teal-50 to orange-50 */
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* Responsive padding */
+@media (min-width: 640px) {
+  .app-wrapper {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .app-wrapper {
+    padding-left: 3.5rem;
+    padding-right: 3.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .app-wrapper {
+    padding-left: 7rem;
+    padding-right: 7rem;
+  }
+}
